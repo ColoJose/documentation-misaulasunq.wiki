@@ -12,3 +12,14 @@ La principal motivación es dar una solución al problemática de saber en que p
 ## Objetivo
 
 Facilitarle al alumno la ubicación de un aula en la UNQ a la cual el debe ir para asistir a la cursada.
+
+## Alcance
+
+Que Comprende:
++ Poder realizar una búsqueda de la materia/comisión/aula
++ Poder cargar mediante un csv la información de las materias para cada cursada
++ Poder visualizar la ubicación del aula en la universidad
+
+Que Quedaría a afuera:
+- Almacenamiento de la imagen en la base de datos.
+- Integración con los demás sistemas de la UNQUI.

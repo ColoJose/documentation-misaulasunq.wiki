@@ -13,3 +13,5 @@ Permite filtrar materias que tiene horarios entre un rango de horas.
 
 
 ### Caso de Uso
+
+![Caso de Uso POC](https://github.com/ColoJose/documentation-misaulasunq/blob/master/Caso%20de%20Uso%20POC.png)

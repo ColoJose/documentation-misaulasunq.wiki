@@ -15,3 +15,6 @@ Permite filtrar materias que tiene horarios entre un rango de horas.
 ### Caso de Uso
 
 ![Caso de Uso POC](https://github.com/ColoJose/documentation-misaulasunq/blob/master/Caso%20de%20Uso%20POC.png)
+
+Descripcion:
+El estudiante selecciona algunos de los filtros disponible para realizar la busqueda, esto le devolvera una lista de materias que cumplen con el criterio de filtro seleccionad donde podra ver los datos acorde a la materia.

@@ -1,6 +1,6 @@
 ### Funcionalidades para la entrega 1
 
-- Se podrá visualizar el mapa de la ubicación de la comisión de una materia
+- Se podrá visualizar el mapa de la ubicación del aula asignada de los horarios de una comisión de una materia
 
 - Se podrá ver las materias que se cursan para el día actual
 
@@ -15,5 +15,3 @@
 - Login: en el extremo derecho de la barra de navegación está el botón de login. Clickeando en el, se abre la página de auth0, la cual nos deja ingresar a través de mail, google, etc. Si la identificación se hacer correctamente, se redirige a la página de admin
 
 - Ver ubicación del aula: habiendo buscado por algún criterio de filtro o de las materias que ya aparecen en la página principal, se clickea en alguna materia. Esto despliega la lista de comisiones que tienen a su derecha el logo de ubicación. Clickeando en este aparece un "modal" (similar a un alert) en el cual se despliega un mapa de la Una, marcando la ubicación del aula donde se va a cursar
-
-- Ver ubicación del aula: se puede filtrar por alguno de los criterios o ver de las materias 

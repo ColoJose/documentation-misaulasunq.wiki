@@ -10,4 +10,4 @@
 
 - Visualización de las Materias (Modificado): Se agrego la posibilidad de ver sugerencias de auto completado en base a las materias o aulas que hay actualmente cargadas. Estas se mostraran en base al input que ingrese el usuario para realizar la búsqueda.
 
--Carga de Materias
+- Carga de Materias

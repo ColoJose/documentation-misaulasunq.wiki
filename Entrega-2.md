@@ -11,3 +11,5 @@
 - Visualización de las Materias (Modificado): Se agrego la posibilidad de ver sugerencias de auto completado en base a las materias o aulas que hay actualmente cargadas. Estas se mostraran en base al input que ingrese el usuario para realizar la búsqueda.
 
 - Carga de Materias
+
+- Se mejoro la pagina agregando spinners de carga para el tiempo de espera de las búsquedas y para la carga del mapa. También se agrego avisos en caso de no encontrar materias para la búsqueda o de no ser posible cargar el mapa.

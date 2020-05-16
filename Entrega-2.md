@@ -10,6 +10,6 @@
 
 - Visualización de las Materias (Modificado): Se agrego la posibilidad de ver sugerencias de auto completado en base a las materias o aulas que hay actualmente cargadas. Estas se mostraran en base al input que ingrese el usuario para realizar la búsqueda.
 
-- Carga de Materias
+- Carga de materias manual: a través de un formulario en la página del administrador, se completan los campos de las comisiones y sus schedules, se valida la información y se agrega la materia
 
 - Se mejoro la pagina agregando spinners de carga para el tiempo de espera de las búsquedas y para la carga del mapa. También se agrego avisos en caso de no encontrar materias para la búsqueda o de no ser posible cargar el mapa.

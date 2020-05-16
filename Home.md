@@ -1,4 +1,4 @@
-# Mis Aulas UNQ
+# Mis Aulas UNQ <img alt="Mis Aulas UNQ Logo" src="https://github.com/ColoJose/documentation-misaulasunq/blob/master/Logo.png" width="40"> 
 
 ## ¿Que es Mis Aulas UNQ?
 

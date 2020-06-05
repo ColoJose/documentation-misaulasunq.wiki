@@ -1,6 +1,6 @@
 ### Funcionalidades para la entrega 3
 
-## Resume de funcionalidades Cliente
+## Resumen de funcionalidades Cliente
 - Filtrar Materia Por Día
 - Visualización de la ubicación del aula (Modificación)
 - Visualización y selección de ruta al aula
@@ -9,12 +9,12 @@
 - Solapado de aulas (Solo Backend)
 - Login (Modificación)
 
-## Resume de funcionalidades Técnicas
+## Resumen de funcionalidades Técnicas
 - Swagger
 - Log4j
 - Codacy
 
-Casos de uso
+## Casos de uso
 ![Caso de Uso Entrega 3](https://raw.githubusercontent.com/ColoJose/documentation-misaulasunq/master/Casos%20de%20Uso/Caso%20de%20Uso%20Entrega%203.png)
 
 ## Funcionalidades Cliente

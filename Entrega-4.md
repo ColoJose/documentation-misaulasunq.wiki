@@ -13,5 +13,5 @@
 
 - _Ver Materias con Superposición de horarios:_ Se facilito una lista en la pantalla de administración para visualizar las materias con una superposición de horario y la posibilidad de entrar a editar sus horarios y comisiones.
 
-- Modificación de Comisión / Horarios (terminar): Se avanzo con los cambios pendientes sobre la edición de comisiones y horarios.
-- _Modificación de Comisión / Horarios (terminar):_
+- Modificación de Comisión / : Se terminaron los cambios pendientes sobre la edición de comisiones y horarios. Dada una materia determinada, se guardan los cambios correspondientes para cada comisión y con sus horarios
+- Paginación de materias: tanto en el panel del admin como en el de alumnos, se visualizan las materias en páginas, pudiendo ir desplazándose en cada una a través de botones.
